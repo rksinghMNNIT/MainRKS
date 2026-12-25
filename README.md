@@ -1,8 +1,4 @@
 # MainRKS
-I am Professor of Electrical Engineering at M.N. National Institute of Technology Allahabad, Prayagraj and serving the institute for more than 30 years. 
-I work primarily in MATLAB coding applied to Power Electronics and Drives. 
-I have also worked for software development with Axciom Corportion on some projects in 2003-04.
-My Interest is web application and database integration.
-I have worked also extensively in Image Processing and Video coding.
-Mathamatical optimaization appplied to power system protection is another area of work.
-Presently mentoring some startups for their project on social wen application.
+Ravindra Kumar Singh is a Professor (HAG) of Electrical Engineering at Motilal Nehru National Institute of Technology Allahabad, India having more than 30 years of experience in teaching & research in the field of power electronics, drives & control.  He has served as the Head of the Department of Electrical Engineering during 2011-2013, Dean (Students Welfare) from 2026-18 and Dean (academics) from 2019-2022. 
+
+He is a member IEEE, Fellow, Institution of Engineers (India). His areas of interest are DC- DC converter, Electrical Drive & its applications. He has published more than 70 papers in Journals and conferences and supervised a number of Doctoral thesis work in different areas. He has attended various National and International conferences both inside and outside the country and presented papers there. He has also chaired various technical sessions in IEEE Conferences.
